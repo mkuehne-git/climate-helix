@@ -23,12 +23,12 @@
     "THREE.JS"
   ],
   "devDependencies": {
-    "@fontsource/dejavu-sans": "^5.3.0",
-    "@fontsource/special-elite": "^5.3.0",
+    "@fontsource/dejavu-sans": "^5.3.1",
+    "@fontsource/special-elite": "^5.3.1",
     "@playwright/test": "^1.63.0",
     "@types/crypto-js": "^4.2.2",
     "@types/node": "^26.6.2",
-    "@types/three": "^0.186.0",
+    "@types/three": "^0.187.0",
     "@vitejs/plugin-basic-ssl": "^2.3.0",
     "crypto-js": "^4.2.0",
     "happy-dom": "^20.14.5",
@@ -41,7 +41,7 @@
   "dependencies": {
     "crypto-js": "^4.2.0",
     "html2canvas": "^1.4.1",
-    "three": "^0.186.0"
+    "three": "^0.187.0"
   },
   "author": "",
   "license": "MIT"
