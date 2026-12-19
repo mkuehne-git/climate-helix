@@ -1,6 +1,10 @@
 # Changelog
 
-## v2.1.0 · 2026-09-27
+## v2.1.1 · 2026-12-19
+
+* Update three.js (0.187), the build and test tools (Vite 8.4, vite-plugin-pwa 2, Vitest 5.1, happy-dom 21, Playwright 1.66) and the packages they use, which closes the open security advisories that have a fix. No functional change.
+
+## v2.1.0 · 2026-09-27 · [23ba7cd](https://github.com/mkuehne-git/climate-helix/commit/23ba7cd)
 
 Climate Helix 2.1 uses less battery and starts faster, and it fixes how the helix shows some months.
 
