@@ -1,6 +1,10 @@
 # Changelog
 
-## v2.1.1 · 2026-12-19
+## v2.1.2 · 2026-12-19
+
+* Minor and patch updates of the dependencies are now merged automatically once the checks pass. No functional change.
+
+## v2.1.1 · 2026-12-19 · [4b15281](https://github.com/mkuehne-git/climate-helix/commit/4b15281)
 
 * Update three.js (0.187), the build and test tools (Vite 8.4, vite-plugin-pwa 2, Vitest 5.1, happy-dom 21, Playwright 1.66) and the packages they use, which closes the open security advisories that have a fix. No functional change.
 

@@ -1,6 +1,6 @@
 {
   "name": "climate-helix",
-  "version": "2.1.1",
+  "version": "2.1.2",
   "description": "3D Climate Helix",
   "main": "main.js",
   "engines": {

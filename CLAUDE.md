@@ -40,6 +40,8 @@ The app follows semantic versioning (`x.y.z`). Fixes and small improvements incr
 
 Always update the version number before creating a commit. Record the new version in `package.json` and add a corresponding entry to `CHANGELOG.md`, headed `## vX.Y.Z · YYYY-MM-DD`; the previous entry gets its commit's short hash as a link. The app shows the changelog to users, so write it for them. The `release` skill (`.claude/skills/release/`) covers the full routine: version, changelog, validation and the approval before committing.
 
+Exception (decided 2026-12-19): Dependabot's patch and minor updates merge by themselves once CI passes (`.github/workflows/dependabot-automerge.yml`), without a version or changelog entry; the next regular version mentions them in its changelog entry if they matter to users. Major updates stay open and are released by hand as usual. Because of these merges, the commit at `HEAD` may not be a version's: link the previous changelog entry to the commit that recorded its version (`git log -1 --format=%h -- package.json`), not to `HEAD`.
+
 ## Git Workflow
 
 Always ask the project owner for approval before creating a commit. Do not commit changes without explicit approval.
