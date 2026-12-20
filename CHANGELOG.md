@@ -1,6 +1,10 @@
 # Changelog
 
-## v2.1.2 · 2026-12-19
+## v2.1.3 · 2026-12-20
+
+* No functional change. The release routine is updated for the automatic dependency merges.
+
+## v2.1.2 · 2026-12-19 · [a994dc6](https://github.com/mkuehne-git/climate-helix/commit/a994dc6)
 
 * Minor and patch updates of the dependencies are now merged automatically once the checks pass. No functional change.
 
